@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>Label</key>
+	<string>com.example.macos-process-exporter</string>
+
+	<key>ProgramArguments</key>
+	<array>
+		<string>/usr/local/bin/macos-process-exporter</string>
+		<string>--listen-address</string>
+		<string>127.0.0.1:9105</string>
+		<string>--collection-interval</string>
+		<string>15s</string>
+	</array>
+
+	<key>RunAtLoad</key>
+	<true/>
+
+	<key>KeepAlive</key>
+	<true/>
+
+	<key>StandardOutPath</key>
+	<string>/tmp/macos-process-exporter.stdout.log</string>
+
+	<key>StandardErrorPath</key>
+	<string>/tmp/macos-process-exporter.stderr.log</string>
+</dict>
+</plist>
